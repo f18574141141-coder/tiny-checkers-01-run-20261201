@@ -17,7 +17,7 @@ def T(P,v,m):
  y=1-2*m
  return [[y*sum(v+P[31-8*j-k] if m else v+P[8*j+k] for k in range(8) if x>>k&1) for x in range(256)] for j in range(4)]
 A=T(M,100,0);B=T(K,170,0);C=T(M,100,1);D=T(K,170,1)
-G=28000
+G=32000
 ND=0;TT={}
 class X(Exception):pass
 def c(s,a,b,c_,d,e,g,p,t,o):
