@@ -17,7 +17,7 @@ def T(P,v,m):
  y=1-2*m
  return [[y*sum(v+P[31-8*j-k] if m else v+P[8*j+k] for k in range(8) if x>>k&1) for x in range(256)] for j in range(4)]
 A=T(M,100,0);B=T(K,170,0);C=T(M,100,1);D=T(K,170,1)
-G=16000
+G=28000
 ND=0;TT={}
 class X(Exception):pass
 def c(s,a,b,c_,d,e,g,p,t,o):
@@ -107,7 +107,7 @@ def ch(a,b,c_,d,g):
  if len(o)==1:return o[0]
  ND=0;bs=o[0];od=list(o)
  try:
-  for dp in range(1,10):
+  for dp in range(1,12):
    al=-1000000;bv=None;sc=[]
    for i,v in enumerate(od):
     n=ap(a,b,c_,d,g,v)
