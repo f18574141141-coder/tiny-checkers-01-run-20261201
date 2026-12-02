@@ -107,7 +107,7 @@ def ch(a,b,c_,d,g):
  if len(o)==1:return o[0]
  ND=0;bs=o[0];od=list(o)
  try:
-  for dp in range(1,12):
+  for dp in range(1,13):
    al=-1000000;bv=None;sc=[]
    for i,v in enumerate(od):
     n=ap(a,b,c_,d,g,v)
